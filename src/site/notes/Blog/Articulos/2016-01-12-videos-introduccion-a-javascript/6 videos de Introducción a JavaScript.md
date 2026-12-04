@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2016-01-12-videos-introduccion-a-javascript/6 videos de Introducción a JavaScript.md","permalink":"/articulos/videos-introduccion-javascript/","dg-permalink":"articulos/videos-introduccion-javascript","title":"6 videos de Introducción a JavaScript","tags":["formacion"],"dg-note-properties":{"title":"6 videos de Introducción a JavaScript","date":"2016-01-12","categories":["gis","javascript"],"tags":["formacion"],"review":true,"description":"Seis vídeos gratuitos de introducción a JavaScript para gente del mundo SIG, sin conocimientos previos de programación web."}}
+{"dg-publish":true,"dg-path":"Articulos/2016-01-12-videos-introduccion-a-javascript/6 videos de Introducción a JavaScript.md","dg-permalink":"articulos/videos-introduccion-javascript","permalink":"/articulos/videos-introduccion-javascript/","title":"6 videos de Introducción a JavaScript","tags":["formacion"],"dg-note-properties":{"title":"6 videos de Introducción a JavaScript","date":"2016-01-12","categories":["gis","javascript"],"tags":["formacion"],"review":true,"description":"Seis vídeos gratuitos de introducción a JavaScript para gente del mundo SIG, sin conocimientos previos de programación web."}}
 ---
 
 

@@ -2,6 +2,7 @@
 {"dg-publish":true,"dg-path":"Posts.md","permalink":"/posts/","dg-note-properties":{}}
 ---
 
+- [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/Una consola retro como panel de mi cerebro digital con IA\|Una consola retro como panel de mi cerebro digital con IA]]: 2026-12-04
 - [[Blog/Articulos/2026-11-11-la-muerte-de-la-interfaz/La muerte de la interfaz a manos de la IA\|La muerte de la interfaz a manos de la IA]]: 2026-11-11
 - [[Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/Con la IA tu trabajo es aprender\|Con la IA tu trabajo es aprender]]: 2026-10-14
 - [[Blog/Articulos/2026-04-13-programadores-en-simcity/Con la IA los programadores ya vivimos en SimCity\|Con la IA los programadores ya vivimos en SimCity]]: 2026-04-13

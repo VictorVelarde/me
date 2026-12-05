@@ -94,7 +94,7 @@ html[data-theme] body.theme-dark {
   --callout-blend-mode: normal;
   --list-indent: 1.35em;
   --list-spacing: 0.2em;
-  --dg-content-max-width: 680px;
+  --dg-content-max-width: 780px;
   --dg-content-font-size: 1.28rem;
   --dg-content-line-height: 1.62;
   --dg-graph-bg: var(--vm-bg);

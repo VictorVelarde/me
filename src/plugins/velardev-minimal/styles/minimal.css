@@ -222,6 +222,10 @@ body .content :is(ul, ol) > li { margin-inline-start: 0; }
 }
 
 .content img { border-radius: 10px; }
+/* Imagen con pie de foto (![[img|pie|ancho]]): el pie ocupa como máximo el ancho de la imagen, sin ensancharla */
+.content .md-figure { display: block; width: fit-content; max-width: 100%; margin: 0.4em 0; }
+.content .md-figure img { display: block; max-width: 100%; height: auto; }
+.content .md-figcaption { display: block; width: 0; min-width: 100%; margin-top: 0.55em; font-size: 0.82em; line-height: 1.4; color: var(--vm-muted); text-wrap: pretty; }
 
 .content code {
   font-family: var(--font-monospace-override);

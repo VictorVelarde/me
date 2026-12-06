@@ -6,6 +6,7 @@ const matterOptions = require("./src/helpers/matterOptions");
 const faviconsPlugin = require("eleventy-plugin-gen-favicons");
 const normalizeFavicon = require("./src/site/normalize-favicon.js");
 const { convertMdHrefs } = require("./src/helpers/linkUtils");
+const { imageRule } = require("./src/helpers/imageCaption");
 const nodePath = require("path");
 
 const FAVICON_SOURCE = "./src/site/favicon.svg";
@@ -370,35 +371,7 @@ module.exports = function(eleventyConfig) {
         function(tokens, idx, options, env, self) {
           return self.renderToken(tokens, idx, options, env, self);
         };
-      md.renderer.rules.image = (tokens, idx, options, env, self) => {
-        const imageName = tokens[idx].content;
-        //"image.png|metadata?|width"
-        const [fileName, ...widthAndMetaData] = imageName.split("|");
-        const lastValue = widthAndMetaData[widthAndMetaData.length - 1];
-        const lastValueIsNumber = !isNaN(lastValue);
-        const width = lastValueIsNumber ? lastValue : null;
-
-        let metaData = "";
-        if (widthAndMetaData.length > 1) {
-          metaData = widthAndMetaData.slice(0, widthAndMetaData.length - 1).join(" ");
-        }
-
-        if (!lastValueIsNumber) {
-          metaData += ` ${lastValue}`;
-        }
-
-        if (width) {
-          const widthIndex = tokens[idx].attrIndex("width");
-          const widthAttr = `${width}px`;
-          if (widthIndex < 0) {
-            tokens[idx].attrPush(["width", widthAttr]);
-          } else {
-            tokens[idx].attrs[widthIndex][1] = widthAttr;
-          }
-        }
-
-        return defaultImageRule(tokens, idx, options, env, self);
-      };
+      md.renderer.rules.image = imageRule(md, defaultImageRule);
 
       const defaultLinkRule =
         md.renderer.rules.link_open ||

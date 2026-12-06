@@ -579,7 +579,8 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
 .content p,
 .content li,
 .content blockquote { text-wrap: pretty; }
-.content h1,
 .content h2,
 .content h3,
 .content h4 { text-wrap: balance; }
+/* El título del post llena el ancho de la columna (balance lo estrechaba); pretty evita la palabra suelta al final */
+.content h1 { text-wrap: pretty; }

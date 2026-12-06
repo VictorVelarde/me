@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2025-02-19-herramientas-gestion-conocimiento/Obsidian como herramienta para un cerebro digital.md","dg-permalink":"articulos/gestion-conocimiento","permalink":"/articulos/gestion-conocimiento/","title":"Usa Obsidian como herramienta para tu cerebro digital","tags":["productividad"],"dg-note-properties":{"title":"Usa Obsidian como herramienta para tu cerebro digital","date":"2025-02-19","tags":["productividad"],"review":true,"starred":true,"description":"Cómo uso Obsidian como cerebro digital: por qué tomo notas, con qué herramientas y cómo organizo mi sistema de notas."}}
+{"dg-publish":true,"dg-path":"Articulos/2025-02-19-herramientas-gestion-conocimiento/Obsidian como herramienta para un cerebro digital.md","dg-permalink":"articulos/gestion-conocimiento","permalink":"/articulos/gestion-conocimiento/","title":"Usa Obsidian como herramienta para tu cerebro digital","tags":["productividad","obsidian","cerebro-digital"],"dg-note-properties":{"title":"Usa Obsidian como herramienta para tu cerebro digital","date":"2025-02-19","tags":["productividad","obsidian","cerebro-digital"],"review":true,"starred":true,"description":"Cómo uso Obsidian como cerebro digital: por qué tomo notas, con qué herramientas y cómo organizo mi sistema de notas."}}
 ---
 
 

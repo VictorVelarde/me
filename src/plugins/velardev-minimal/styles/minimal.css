@@ -169,7 +169,18 @@ body.no-filetree .content {
 .content li { color: var(--vm-text); }
 .content p { margin: 0 0 1.15em; }
 .content ul, .content ol { margin: 0 0 1.15em; padding-inline-start: 1.35em; }
-.content li > ul, .content li > ol { margin: 0.35em 0; padding-inline-start: 1.2em; }
+.content ol { padding-inline-start: 1.8em; }
+.content li > ul, .content li > ol { margin: 0.35em 0; padding-inline-start: 1.1em; }
+.content li > ol { padding-inline-start: 1.8em; }
+/* La sangría la pone solo el padding de la lista: el tema base añadía además un margen por <li> (--list-indent / 3ch) y la duplicaba */
+body .content :is(ul, ol) > li { margin-inline-start: 0; }
+/* Móvil: sangría más estrecha para no comer el ancho de la columna */
+@media (max-width: 600px) {
+  .content ul { padding-inline-start: 1.05em; }
+  .content ol { padding-inline-start: 1.6em; }
+  .content li > ul { padding-inline-start: 0.95em; }
+  .content li > ol { padding-inline-start: 1.6em; }
+}
 .content li { margin: 0.25em 0; margin-inline-start: 0; padding-inline-start: 0; }
 .content li::marker { color: var(--vm-muted); }
 

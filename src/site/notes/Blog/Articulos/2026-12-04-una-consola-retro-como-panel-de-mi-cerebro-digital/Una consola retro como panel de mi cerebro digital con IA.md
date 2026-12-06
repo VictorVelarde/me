@@ -3,7 +3,7 @@
 ---
 
 
-![portada-r36s-cerebro-digital.jpg\|Foto de portada: una consola R36S mostrando una aplicación personalizada para manejar mi cerebro digital con IA](/img/user/Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/media/portada-r36s-cerebro-digital.jpg)
+![portada-r36s-cerebro-digital.jpg\|Mi R36S ](/img/user/Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/media/portada-r36s-cerebro-digital.jpg)
 
 Tengo una consola retro R36S, que compré para jugar a ratos muertos y recordar los clásicos. La tenía un poco olvidada, así que hace poco le puse un adaptador wifi y me pregunté qué más podía hacer con ella, dentro del sistema de agentes con IA y cerebro digital que tengo montado.
 

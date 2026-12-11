@@ -565,15 +565,19 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
    amplía un 22 % anclada abajo y el marco recorta lo sobrante, sin tocar el
    fichero (que gestiona Digital Garden). Si algún día se reexporta la imagen
    sin márgenes, basta con borrar este bloque. */
-.content p:has(> img[src$="/Fondo.png"]) {
+.content p:has(> img[src$="/Fondo.png"]),
+.content p:has(> picture > img[src$="/Fondo.png"]) {
   overflow: hidden;
   border-radius: 10px;
   line-height: 0;
 }
+.content picture:has(> img[src$="/Fondo.png"]) { display: block; }
 .content img[src$="/Fondo.png"] {
   display: block;
   width: 100%;
   height: auto;
+  /* Proporción del PNG: la copia WebP redondea el alto y movería el texto de debajo medio píxel. */
+  aspect-ratio: 1168 / 373;
   border-radius: 0;
   transform: scale(1.22);
   transform-origin: 50% 100%;

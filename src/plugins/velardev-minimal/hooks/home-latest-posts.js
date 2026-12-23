@@ -11,6 +11,8 @@ const { fechaCorta } = require("./_fecha");
 // elige ni se ordena nada: se parte de la lista que Dataview ya ha generado y,
 // para cada enlace, se busca la nota para sacar su fecha y su primer párrafo.
 // Un enlace sin nota o sin fecha se deja tal cual. La lista pierde las viñetas.
+// Si Dataview deja texto detrás del enlace (Home EN: "(in Spanish)" en los
+// posts sin traducción), se quita de ahí y va como etiqueta tras la fecha.
 //
 // Va como transform y lee las notas del disco al arrancar, así no hay que
 // tocar Inicio.md ni Home.md y sobrevive a las publicaciones desde Obsidian.
@@ -88,20 +90,25 @@ const ESTILOS = `<style>
 
 // Heading "Últimos posts" / "Latest posts" (h2 o h3) + su <ul> de Dataview.
 const BLOQUE = /(<h[23](?:\s[^>]*)?\sid="(?:ultimos-posts|latest-posts)"[^>]*>[\s\S]*?<\/h[23]>\s*<ul class="block-language-dataview">)([\s\S]*?)(<\/ul>)/;
-const ITEM = /(<li>\s*<a [^>]*href="([^"]+)"[^>]*>[\s\S]*?<\/a>)(\s*<\/li>)/g;
+const ITEM = /(<li>\s*<a [^>]*href="([^"]+)"[^>]*>[\s\S]*?<\/a>)([^<]*)(<\/li>)/g;
+
+// " (in Spanish) " -> "in Spanish"
+const etiqueta = (t) => t.replace(/\s+/g, " ").trim().replace(/^\((.*)\)$/, "$1").trim();
 
 function enriquecerLista(html, posts, en) {
   if (!posts.size || !BLOQUE.test(html)) return html;
   let tocado = false;
   const nuevo = html.replace(BLOQUE, (_m, inicio, items, fin) => {
-    const conMeta = items.replace(ITEM, (m, enlace, href, cierre) => {
+    const conMeta = items.replace(ITEM, (m, enlace, href, resto, cierre) => {
       const p = posts.get(sinBarraFinal(href));
       if (!p) return m;
       tocado = true;
       return (
         enlace +
         (p.gancho ? `<span class="latest-post-excerpt">${esc(p.gancho)}</span>` : "") +
-        `<time class="latest-post-date" datetime="${esc(p.fecha)}">${esc(fechaCorta(p.fecha, en))}</time>` +
+        `<span class="latest-post-date"><time datetime="${esc(p.fecha)}">${esc(fechaCorta(p.fecha, en))}</time>` +
+        (etiqueta(resto) ? ` · <span class="latest-post-lang">${etiqueta(resto)}</span>` : "") +
+        `</span>` +
         cierre
       );
     });

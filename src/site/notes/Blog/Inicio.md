@@ -7,7 +7,7 @@
 
 ![Fondo.png](/img/user/Blog/Media/Fondo.png)
 
-Construyo software que resuelve problemas reales, con una formación fullstack y gusto por las interfaces y la construcción de producto.
+Construyo software que resuelve problemas reales, con una formación fullstack y un interés especial por el producto y las interfaces entre personas e IA.
 
 ## Últimos posts
 - [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/Una consola retro como panel de mi cerebro digital con IA\|Una consola retro como panel de mi cerebro digital con IA]]

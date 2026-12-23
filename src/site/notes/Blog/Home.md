@@ -7,7 +7,7 @@
 
 ![Fondo.png](/img/user/Blog/Media/Fondo.png)
 
-I build software that solves real problems, with a fullstack background and a strong interest in designing interfaces and building products.
+I build software that solves real problems, with a fullstack background and a strong interest in building products and the interfaces between people and AI.
 
 ## Latest posts
 - [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/Una consola retro como panel de mi cerebro digital con IA\|Una consola retro como panel de mi cerebro digital con IA]]

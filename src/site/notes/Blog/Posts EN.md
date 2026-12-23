@@ -13,7 +13,7 @@
 - [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 03 - Running a prompt\|Promptly 03 - Running a prompt]]: 2025-05-16
 - [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 02 - Listing prompts\|Promptly 02 - Listing prompts]]: 2025-05-15
 - [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 01 - Project kickoff\|Promptly 01 - Project kickoff]]: 2025-05-14
-- [[Blog/Articulos/2025-02-19-herramientas-gestion-conocimiento/Obsidian como herramienta para un cerebro digital\|Obsidian como herramienta para un cerebro digital]]: 2025-02-19 · in Spanish
+- [[Blog/Articulos/2025-02-19-herramientas-gestion-conocimiento/Obsidian as a tool for your digital brain\|Obsidian as a tool for your digital brain]]: 2025-02-19
 - [[Blog/Articulos/2018-01-29-working-effectively-with-legacy-code/Working effectively with legacy code\|Working effectively with legacy code]]: 2018-01-29 · in Spanish
 - [[Blog/Articulos/2017-06-05-jornadas-sig-libre-girona-2017/Jornadas SIG Libre Girona\|Jornadas SIG Libre Girona]]: 2017-06-05 · in Spanish
 - [[Blog/Articulos/2017-02-28-brackets-un-editor-agil-para-desarrollo-web/Brackets un editor ágil para desarrollo web\|Brackets un editor ágil para desarrollo web]]: 2017-02-28 · in Spanish

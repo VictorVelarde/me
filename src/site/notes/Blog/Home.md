@@ -11,10 +11,10 @@ I build software that solves real problems, with a fullstack background and a st
 
 ## Latest posts
 - [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/A retro handheld as the dashboard for my AI-powered digital brain\|A retro handheld as the dashboard for my AI-powered digital brain]]
-- [[Blog/Articulos/2026-11-11-la-muerte-de-la-interfaz/La muerte de la interfaz a manos de la IA\|La muerte de la interfaz a manos de la IA]] (in Spanish)
-- [[Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/Con la IA tu trabajo es aprender\|Con la IA tu trabajo es aprender]] (in Spanish)
-- [[Blog/Articulos/2026-04-13-programadores-en-simcity/Con la IA los programadores ya vivimos en SimCity\|Con la IA los programadores ya vivimos en SimCity]] (in Spanish)
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 01 - El arranque del proyecto\|Promptly 01 - El arranque del proyecto]] (in Spanish)
+- [[Blog/Articulos/2026-11-11-la-muerte-de-la-interfaz/The death of the interface at the hands of AI\|The death of the interface at the hands of AI]]
+- [[Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/With AI, your job is learning\|With AI, your job is learning]]
+- [[Blog/Articulos/2026-04-13-programadores-en-simcity/With AI, we programmers already live in SimCity\|With AI, we programmers already live in SimCity]]
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 01 - Project kickoff\|Promptly 01 - Project kickoff]]
 
 { .block-language-dataview}
 

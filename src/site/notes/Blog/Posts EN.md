@@ -3,16 +3,16 @@
 ---
 
 - [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/A retro handheld as the dashboard for my AI-powered digital brain\|A retro handheld as the dashboard for my AI-powered digital brain]]: 2026-12-04
-- [[Blog/Articulos/2026-11-11-la-muerte-de-la-interfaz/La muerte de la interfaz a manos de la IA\|La muerte de la interfaz a manos de la IA]]: 2026-11-11 · in Spanish
-- [[Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/Con la IA tu trabajo es aprender\|Con la IA tu trabajo es aprender]]: 2026-10-14 · in Spanish
-- [[Blog/Articulos/2026-04-13-programadores-en-simcity/Con la IA los programadores ya vivimos en SimCity\|Con la IA los programadores ya vivimos en SimCity]]: 2026-04-13 · in Spanish
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 07 - Perfil y licencia\|Promptly 07 - Perfil y licencia]]: 2025-05-20 · in Spanish
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 06 - Búsqueda de prompts\|Promptly 06 - Búsqueda de prompts]]: 2025-05-19 · in Spanish
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 05 - Importación de prompts\|Promptly 05 - Importación de prompts]]: 2025-05-18 · in Spanish
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 04 - Publicar un prompt\|Promptly 04 - Publicar un prompt]]: 2025-05-17 · in Spanish
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 03 - Ejecutar un prompt\|Promptly 03 - Ejecutar un prompt]]: 2025-05-16 · in Spanish
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 02 - Listar prompts\|Promptly 02 - Listar prompts]]: 2025-05-15 · in Spanish
-- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 01 - El arranque del proyecto\|Promptly 01 - El arranque del proyecto]]: 2025-05-14 · in Spanish
+- [[Blog/Articulos/2026-11-11-la-muerte-de-la-interfaz/The death of the interface at the hands of AI\|The death of the interface at the hands of AI]]: 2026-11-11
+- [[Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/With AI, your job is learning\|With AI, your job is learning]]: 2026-10-14
+- [[Blog/Articulos/2026-04-13-programadores-en-simcity/With AI, we programmers already live in SimCity\|With AI, we programmers already live in SimCity]]: 2026-04-13
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 07 - Profile and license\|Promptly 07 - Profile and license]]: 2025-05-20
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 06 - Searching prompts\|Promptly 06 - Searching prompts]]: 2025-05-19
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 05 - Importing prompts\|Promptly 05 - Importing prompts]]: 2025-05-18
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 04 - Publishing a prompt\|Promptly 04 - Publishing a prompt]]: 2025-05-17
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 03 - Running a prompt\|Promptly 03 - Running a prompt]]: 2025-05-16
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 02 - Listing prompts\|Promptly 02 - Listing prompts]]: 2025-05-15
+- [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 01 - Project kickoff\|Promptly 01 - Project kickoff]]: 2025-05-14
 - [[Blog/Articulos/2025-02-19-herramientas-gestion-conocimiento/Obsidian como herramienta para un cerebro digital\|Obsidian como herramienta para un cerebro digital]]: 2025-02-19 · in Spanish
 - [[Blog/Articulos/2018-01-29-working-effectively-with-legacy-code/Working effectively with legacy code\|Working effectively with legacy code]]: 2018-01-29 · in Spanish
 - [[Blog/Articulos/2017-06-05-jornadas-sig-libre-girona-2017/Jornadas SIG Libre Girona\|Jornadas SIG Libre Girona]]: 2017-06-05 · in Spanish

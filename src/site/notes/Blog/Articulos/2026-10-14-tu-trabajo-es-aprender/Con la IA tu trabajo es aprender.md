@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2026-10-14-tu-trabajo-es-aprender/Con la IA tu trabajo es aprender.md","dg-permalink":"articulos/tu-trabajo-es-aprender","permalink":"/articulos/tu-trabajo-es-aprender/","title":"Con la IA tu trabajo es aprender","tags":["ia","aprendizaje","blog","claude-code"],"dg-note-properties":{"categoria":"blog-post","tags":["ia","aprendizaje","blog","claude-code"],"title":"Con la IA tu trabajo es aprender","date":"2026-10-14","categories":["ia"],"review":false,"coverImage":"Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/media/portada-tu-trabajo-es-aprender.jpg","starred":true,"description":"Con la IA, tu trabajo programando es aprender lo que necesita tu usuario y cómo funciona tu sistema. Pasos mínimos para llevar una feature a producción."}}
+{"dg-publish":true,"dg-path":"Articulos/2026-10-14-tu-trabajo-es-aprender/Con la IA tu trabajo es aprender.md","dg-permalink":"articulos/tu-trabajo-es-aprender","permalink":"/articulos/tu-trabajo-es-aprender/","title":"Con la IA tu trabajo es aprender","tags":["ia","aprendizaje","blog","claude-code"],"dg-note-properties":{"categoria":"blog-post","tags":["ia","aprendizaje","blog","claude-code"],"title":"Con la IA tu trabajo es aprender","date":"2026-10-14","categories":["ia"],"review":false,"coverImage":"Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/media/portada-tu-trabajo-es-aprender.jpg","starred":true,"description":"Con la IA, tu trabajo programando es aprender lo que necesita tu usuario y cómo funciona tu sistema. Pasos mínimos para llevar una feature a producción.","translation":"/en/articles/your-job-is-learning/"}}
 ---
 
 
@@ -45,7 +45,7 @@ Tener una subscripción a Claude o ChatGPT debería bastar. Hay un montón de ru
 
 En mi experiencia, la clave no son las skills sino tener claro el proceso de desarrollo que quieres seguir y cuáles son los puntos clave donde encajas tú como humano vs lo que hace la IA. Esto puede cambiar en función de tu equipo, experiencia, hábitos… no hay una bala de plata, pero es bueno que al menos haya un consenso básico en el equipo. 
 
-Dicho esto, y si aun no tienes un proceso claro, te animo a probar cosas como las de [Addy Osmani Agent Skills](https://skills.addy.ie/), un tipo listo que ahora además se ha ido a trabajar de Google a Antrophic, algo sabrá. 
+Dicho esto, y si aun no tienes un proceso claro, te animo a probar cosas como las de [Addy Osmani Agent Skills](https://skills.addy.ie/), un tipo listo que ahora además se ha ido a trabajar de Google a Anthropic, algo sabrá. 
 
 Los dos puntos más importantes: **que la especificación inicial esté clara** y **que esté claro cómo vas a probar** que lo desarrollado lo cumple.
 
@@ -96,6 +96,7 @@ Eso implica desarrollar teniendo especialmente en cuenta las trazas. Algunas cos
 - Antes de escribir código, pregúntate (o pregúntale a tu LLM): ¿cómo voy a saber en producción que esta feature funciona y que la usan?. Apunta 2 o 3 señales: un evento al completar el flujo, un contador de errores, el tiempo de la operación nueva...
 - Mételo en la especificación: pide trazas en los puntos clave, con el identificador del cliente, para que nazcan con el código y no se añadan después.
 - Antes de mergear, con las métricas ya activas en desarrollo o integración, pídele a tu herramienta (por ejemplo Honeycomb) el dashboard de la feature y comprueba que cuenta lo que esperabas.
+
 ---
 
 La IA es una gran revolución, sin duda, y las técnicas van a seguir cambiando: lo que hoy es una skill mañana será una capacidad más del modelo. Pero muchos principios se mantienen, y a mí me parecen especialmente importantes tres:

@@ -14,26 +14,26 @@
 - [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 02 - Listing prompts\|Promptly 02 - Listing prompts]]: 2025-05-15
 - [[Blog/Articulos/2025-05-coleccion-promptly/Promptly 01 - Project kickoff\|Promptly 01 - Project kickoff]]: 2025-05-14
 - [[Blog/Articulos/2025-02-19-herramientas-gestion-conocimiento/Obsidian as a tool for your digital brain\|Use Obsidian as a tool for your digital brain]]: 2025-02-19
-- [[Blog/Articulos/2018-01-29-working-effectively-with-legacy-code/Working effectively with legacy code\|Working effectively with legacy code]]: 2018-01-29 · in Spanish
-- [[Blog/Articulos/2017-06-05-jornadas-sig-libre-girona-2017/Jornadas SIG Libre Girona\|Jornadas SIG Libre Girona]]: 2017-06-05 · in Spanish
-- [[Blog/Articulos/2017-02-28-brackets-un-editor-agil-para-desarrollo-web/Brackets un editor ágil para desarrollo web\|Brackets: un editor ágil para desarrollo web]]: 2017-02-28 · in Spanish
-- [[Blog/Articulos/2016-01-20-visor-de-terremotos-del-usgs-con-openlayers/Visor de terremotos del USGS con OpenLayers\|Visor de terremotos del USGS con OpenLayers]]: 2016-01-20 · in Spanish
-- [[Blog/Articulos/2016-01-12-videos-introduccion-a-javascript/6 videos de Introducción a JavaScript\|6 videos de Introducción a JavaScript]]: 2016-01-12 · in Spanish
-- [[Blog/Articulos/2015-02-24-recursos-para-aprender-qgis/Recursos para aprender QGIS\|Recursos para aprender QGIS]]: 2015-02-24 · in Spanish
-- [[Blog/Articulos/2015-01-23-como-utilizar-datos-geograficos-publicos-de-la-nasa-srtm-con-un-software-libre-como-qgis/Cómo utilizar datos geográficos públicos de la NASA (SRTM) con un software libre como QGIS\|Cómo utilizar datos geográficos públicos de la NASA (SRTM) con un software libre como QGIS]]: 2015-01-23 · in Spanish
-- [[Blog/Articulos/2015-01-07-3-lenguajes-de-programacion-para-sig/3 lenguajes de programación para SIG\|3 lenguajes de programación para SIG]]: 2015-01-07 · in Spanish
-- [[Blog/Articulos/2014-12-18-como-utilizar-datos-geograficos-publicos-de-openstreetmap-con-un-software-libre-como-qgis/Cómo utilizar datos geográficos públicos de OpenStreetMap con un software libre como QGIS\|Cómo utilizar datos geográficos públicos de OpenStreetMap con un software libre como QGIS]]: 2014-12-18 · in Spanish
-- [[Blog/Articulos/2013-06-25-instalacion-de-librerias-netcdf-python-en-un-sistema-windows/Instalación de librerías NetCDF + Python en un sistema Windows\|Instalación de librerías NetCDF + Python en un sistema Windows]]: 2013-06-25 · in Spanish
-- [[Blog/Articulos/2013-06-15-materiales-curso-openlayers-e-ikimap-dgsig-2013/Materiales curso OpenLayers e Ikimap - DGSIG 2013\|Materiales curso OpenLayers e Ikimap - DGSIG 2013]]: 2013-06-15 · in Spanish
-- [[Blog/Articulos/2012-10-13-sig-en-la-nube/Nuevas tendencias los SIG en la nube\|Nuevas tendencias: los SIG en la nube]]: 2012-10-13 · in Spanish
-- [[Blog/Articulos/2011-12-04-aplicaciones-geograficas-web-moviles/Aplicaciones geográficas web móviles\|Aplicaciones geográficas web móviles]]: 2011-12-04 · in Spanish
-- [[Blog/Articulos/2011-04-21-openlayers-y-pestanas-de-jquery/OpenLayers y pestañas con jQuery\|OpenLayers y pestañas con jQuery]]: 2011-04-21 · in Spanish
-- [[Blog/Articulos/2011-02-08-menu-contextual-mapa-api-javascript-arcgis-server/Menu contextual sobre mapa - API Javascript ESRI\|Menu contextual sobre mapa - API Javascript ESRI]]: 2011-02-08 · in Spanish
-- [[Blog/Articulos/2011-01-31-material-de-introduccion-a-openlayers/Material de introducción a OpenLayers\|Material de introducción a OpenLayers]]: 2011-01-31 · in Spanish
-- [[Blog/Articulos/2010-05-10-convertir-rasters-de-un-directorio-a-otro-formato-con-gdal/Convertir rasters de un directorio a otro formato con gdal\|Convertir rasters de un directorio a otro formato con gdal]]: 2010-05-10 · in Spanish
-- [[Blog/Articulos/2009-12-29-geoproceso-interactivo-geoproceso-en-batch/Geoproceso interactivo vs geoproceso en batch\|Geoproceso interactivo vs geoproceso en batch]]: 2009-12-29 · in Spanish
-- [[Blog/Articulos/2009-11-09-descarga-de-ficheros-desde-web-coverage-service-wcs/Descarga de ficheros desde Web Coverage Service (WCS)\|Descarga de ficheros desde Web Coverage Service (WCS)]]: 2009-11-09 · in Spanish
-- [[Blog/Articulos/2009-10-03-conferenciaesri2009/Conferencia de usuarios ESRI España 2009\|Conferencia de usuarios ESRI España 2009]]: 2009-10-03 · in Spanish
-- [[Blog/Articulos/2009-02-02-shp2geojson/Cómo convertir un shapefile a geojson\|Cómo convertir un shapefile a geojson]]: 2009-02-02 · in Spanish
+- [[Blog/Articulos/2018-01-29-working-effectively-with-legacy-code/Working effectively with legacy code (EN)\|Working effectively with legacy code]]: 2018-01-29
+- [[Blog/Articulos/2017-06-05-jornadas-sig-libre-girona-2017/Girona Free GIS Conference (Jornadas SIG Libre)\|Girona Free GIS Conference (Jornadas SIG Libre)]]: 2017-06-05
+- [[Blog/Articulos/2017-02-28-brackets-un-editor-agil-para-desarrollo-web/Brackets - an agile editor for web development\|Brackets: an agile editor for web development]]: 2017-02-28
+- [[Blog/Articulos/2016-01-20-visor-de-terremotos-del-usgs-con-openlayers/USGS earthquake viewer with OpenLayers\|USGS earthquake viewer with OpenLayers]]: 2016-01-20
+- [[Blog/Articulos/2016-01-12-videos-introduccion-a-javascript/6 introductory videos on JavaScript\|6 introductory videos on JavaScript]]: 2016-01-12
+- [[Blog/Articulos/2015-02-24-recursos-para-aprender-qgis/Resources to learn QGIS\|Resources to learn QGIS]]: 2015-02-24
+- [[Blog/Articulos/2015-01-23-como-utilizar-datos-geograficos-publicos-de-la-nasa-srtm-con-un-software-libre-como-qgis/How to use public geographic data from NASA (SRTM) with free software like QGIS\|How to use public geographic data from NASA (SRTM) with free software like QGIS]]: 2015-01-23
+- [[Blog/Articulos/2015-01-07-3-lenguajes-de-programacion-para-sig/3 programming languages for GIS\|3 programming languages for GIS]]: 2015-01-07
+- [[Blog/Articulos/2014-12-18-como-utilizar-datos-geograficos-publicos-de-openstreetmap-con-un-software-libre-como-qgis/How to use public geographic data from OpenStreetMap with free software like QGIS\|How to use public geographic data from OpenStreetMap with free software like QGIS]]: 2014-12-18
+- [[Blog/Articulos/2013-06-25-instalacion-de-librerias-netcdf-python-en-un-sistema-windows/Installing NetCDF + Python libraries on a Windows system\|Installing NetCDF + Python libraries on a Windows system]]: 2013-06-25
+- [[Blog/Articulos/2013-06-15-materiales-curso-openlayers-e-ikimap-dgsig-2013/OpenLayers and Ikimap course materials - DGSIG 2013\|OpenLayers and Ikimap course materials - DGSIG 2013]]: 2013-06-15
+- [[Blog/Articulos/2012-10-13-sig-en-la-nube/New trends - GIS in the cloud\|New trends: GIS in the cloud]]: 2012-10-13
+- [[Blog/Articulos/2011-12-04-aplicaciones-geograficas-web-moviles/Mobile geographic web applications\|Mobile geographic web applications]]: 2011-12-04
+- [[Blog/Articulos/2011-04-21-openlayers-y-pestanas-de-jquery/OpenLayers and tabs with jQuery\|OpenLayers and tabs with jQuery]]: 2011-04-21
+- [[Blog/Articulos/2011-02-08-menu-contextual-mapa-api-javascript-arcgis-server/Context menu on a map - ESRI Javascript API\|Context menu on a map - ESRI Javascript API]]: 2011-02-08
+- [[Blog/Articulos/2011-01-31-material-de-introduccion-a-openlayers/Introductory OpenLayers materials\|Introductory OpenLayers materials]]: 2011-01-31
+- [[Blog/Articulos/2010-05-10-convertir-rasters-de-un-directorio-a-otro-formato-con-gdal/Converting the rasters in a directory to another format with gdal\|Converting the rasters in a directory to another format with gdal]]: 2010-05-10
+- [[Blog/Articulos/2009-12-29-geoproceso-interactivo-geoproceso-en-batch/Interactive vs batch geoprocessing\|Interactive vs batch geoprocessing]]: 2009-12-29
+- [[Blog/Articulos/2009-11-09-descarga-de-ficheros-desde-web-coverage-service-wcs/Downloading files from a Web Coverage Service (WCS)\|Downloading files from a Web Coverage Service (WCS)]]: 2009-11-09
+- [[Blog/Articulos/2009-10-03-conferenciaesri2009/ESRI Spain Users Conference 2009\|ESRI Spain Users Conference 2009]]: 2009-10-03
+- [[Blog/Articulos/2009-02-02-shp2geojson/How to convert a shapefile to GeoJSON\|How to convert a shapefile to GeoJSON]]: 2009-02-02
 
 { .block-language-dataview}

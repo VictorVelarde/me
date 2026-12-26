@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 02 - Listing prompts.md","dg-permalink":"en/articles/promptly-02-listing","permalink":"/en/articles/promptly-02-listing/","title":"Promptly 02 - Listing prompts","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 02 - Listing prompts","date":"2025-05-15","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 2: user sign-up and login, persistence and a first UI for listing prompts.","lang":"en","translation":"/articulos/promptly-02-listar/"}}
+{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 02 - Listing prompts.md","dg-permalink":"articles/promptly-02-listing","permalink":"/articles/promptly-02-listing/","title":"Promptly 02 - Listing prompts","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 02 - Listing prompts","date":"2025-05-15","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 2: user sign-up and login, persistence and a first UI for listing prompts.","lang":"en","translation":"/articulos/promptly-02-listar/"}}
 ---
 
 

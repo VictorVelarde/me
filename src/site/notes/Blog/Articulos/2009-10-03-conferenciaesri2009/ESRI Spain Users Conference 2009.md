@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2009-10-03-conferenciaesri2009/ESRI Spain Users Conference 2009.md","dg-permalink":"en/articles/esri-spain-2009","permalink":"/en/articles/esri-spain-2009/","title":"ESRI Spain Users Conference 2009","tags":["conference"],"dg-note-properties":{"title":"ESRI Spain Users Conference 2009","date":"2009-10-03","categories":["esri","gis"],"tags":["conference"],"description":"Report on the ESRI Spain 2009 users conference in Madrid and on the Geolics poster, about geoprocessing with ArcGIS Server at IHCantabria.","lang":"en","translation":"/articulos/esri-espana-2009/"}}
+{"dg-publish":true,"dg-path":"Articulos/2009-10-03-conferenciaesri2009/ESRI Spain Users Conference 2009.md","dg-permalink":"articles/esri-spain-2009","permalink":"/articles/esri-spain-2009/","title":"ESRI Spain Users Conference 2009","tags":["conference"],"dg-note-properties":{"title":"ESRI Spain Users Conference 2009","date":"2009-10-03","categories":["esri","gis"],"tags":["conference"],"description":"Report on the ESRI Spain 2009 users conference in Madrid and on the Geolics poster, about geoprocessing with ArcGIS Server at IHCantabria.","lang":"en","translation":"/articulos/esri-espana-2009/"}}
 ---
 
 

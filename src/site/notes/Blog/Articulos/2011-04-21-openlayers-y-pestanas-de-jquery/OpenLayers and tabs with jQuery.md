@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2011-04-21-openlayers-y-pestanas-de-jquery/OpenLayers and tabs with jQuery.md","dg-permalink":"en/articles/openlayers-jquery-tabs","permalink":"/en/articles/openlayers-jquery-tabs/","title":"OpenLayers and tabs with jQuery","tags":["jquery","jqueryui","openlayers","popup","tabs"],"dg-note-properties":{"title":"OpenLayers and tabs with jQuery","date":"2011-04-21","categories":["gis","javascript"],"tags":["jquery","jqueryui","openlayers","popup","tabs"],"description":"How to include jQuery UI tabs inside an OpenLayers popup, with the full code.","lang":"en","translation":"/articulos/openlayers-pestanas-jquery/"}}
+{"dg-publish":true,"dg-path":"Articulos/2011-04-21-openlayers-y-pestanas-de-jquery/OpenLayers and tabs with jQuery.md","dg-permalink":"articles/openlayers-jquery-tabs","permalink":"/articles/openlayers-jquery-tabs/","title":"OpenLayers and tabs with jQuery","tags":["jquery","jqueryui","openlayers","popup","tabs"],"dg-note-properties":{"title":"OpenLayers and tabs with jQuery","date":"2011-04-21","categories":["gis","javascript"],"tags":["jquery","jqueryui","openlayers","popup","tabs"],"description":"How to include jQuery UI tabs inside an OpenLayers popup, with the full code.","lang":"en","translation":"/articulos/openlayers-pestanas-jquery/"}}
 ---
 
 

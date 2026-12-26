@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2016-01-12-videos-introduccion-a-javascript/6 introductory videos on JavaScript.md","dg-permalink":"en/articles/javascript-intro-videos","permalink":"/en/articles/javascript-intro-videos/","title":"6 introductory videos on JavaScript","tags":["training"],"dg-note-properties":{"title":"6 introductory videos on JavaScript","date":"2016-01-12","categories":["gis","javascript"],"tags":["training"],"description":"Six free introductory JavaScript videos for people in the GIS world, with no previous knowledge of web programming.","lang":"en","translation":"/articulos/videos-introduccion-javascript/"}}
+{"dg-publish":true,"dg-path":"Articulos/2016-01-12-videos-introduccion-a-javascript/6 introductory videos on JavaScript.md","dg-permalink":"articles/javascript-intro-videos","permalink":"/articles/javascript-intro-videos/","title":"6 introductory videos on JavaScript","tags":["training"],"dg-note-properties":{"title":"6 introductory videos on JavaScript","date":"2016-01-12","categories":["gis","javascript"],"tags":["training"],"description":"Six free introductory JavaScript videos for people in the GIS world, with no previous knowledge of web programming.","lang":"en","translation":"/articulos/videos-introduccion-javascript/"}}
 ---
 
 

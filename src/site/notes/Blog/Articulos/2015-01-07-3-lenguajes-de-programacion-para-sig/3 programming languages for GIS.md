@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2015-01-07-3-lenguajes-de-programacion-para-sig/3 programming languages for GIS.md","dg-permalink":"en/articles/3-programming-languages-gis","permalink":"/en/articles/3-programming-languages-gis/","title":"3 programming languages for GIS","tags":["training"],"dg-note-properties":{"title":"3 programming languages for GIS","date":"2015-01-07","categories":["gis"],"tags":["training"],"description":"What to learn to work in GIS (SQL, Python and JavaScript) and how to combine them to build your own mix of technologies.","lang":"en","translation":"/articulos/3-lenguajes-sig/"}}
+{"dg-publish":true,"dg-path":"Articulos/2015-01-07-3-lenguajes-de-programacion-para-sig/3 programming languages for GIS.md","dg-permalink":"articles/3-programming-languages-gis","permalink":"/articles/3-programming-languages-gis/","title":"3 programming languages for GIS","tags":["training"],"dg-note-properties":{"title":"3 programming languages for GIS","date":"2015-01-07","categories":["gis"],"tags":["training"],"description":"What to learn to work in GIS (SQL, Python and JavaScript) and how to combine them to build your own mix of technologies.","lang":"en","translation":"/articulos/3-lenguajes-sig/"}}
 ---
 
 

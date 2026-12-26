@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2017-02-28-brackets-un-editor-agil-para-desarrollo-web/Brackets - an agile editor for web development.md","dg-permalink":"en/articles/brackets-web-editor","permalink":"/en/articles/brackets-web-editor/","title":"Brackets: an agile editor for web development","dg-note-properties":{"title":"Brackets: an agile editor for web development","date":"2017-02-28","categories":["javascript","opensource"],"description":"Brackets, a free and agile code editor for web development, in the context of the explosion of editors like Sublime, Atom or Code.","lang":"en","translation":"/articulos/brackets-editor-web/"}}
+{"dg-publish":true,"dg-path":"Articulos/2017-02-28-brackets-un-editor-agil-para-desarrollo-web/Brackets - an agile editor for web development.md","dg-permalink":"articles/brackets-web-editor","permalink":"/articles/brackets-web-editor/","title":"Brackets: an agile editor for web development","dg-note-properties":{"title":"Brackets: an agile editor for web development","date":"2017-02-28","categories":["javascript","opensource"],"description":"Brackets, a free and agile code editor for web development, in the context of the explosion of editors like Sublime, Atom or Code.","lang":"en","translation":"/articulos/brackets-editor-web/"}}
 ---
 
 

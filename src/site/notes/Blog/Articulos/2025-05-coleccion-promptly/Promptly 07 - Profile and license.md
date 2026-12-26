@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 07 - Profile and license.md","dg-permalink":"en/articles/promptly-07-profile-license","permalink":"/en/articles/promptly-07-profile-license/","title":"Promptly 07 - Profile and license","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 07 - Profile and license","date":"2025-05-20","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Last session in the Promptly series: user profile and prompt licenses.","lang":"en","translation":"/articulos/promptly-07-perfil-licencia/"}}
+{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 07 - Profile and license.md","dg-permalink":"articles/promptly-07-profile-license","permalink":"/articles/promptly-07-profile-license/","title":"Promptly 07 - Profile and license","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 07 - Profile and license","date":"2025-05-20","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Last session in the Promptly series: user profile and prompt licenses.","lang":"en","translation":"/articulos/promptly-07-perfil-licencia/"}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2018-01-29-working-effectively-with-legacy-code/Working effectively with legacy code (EN).md","dg-permalink":"en/articles/legacy-code","permalink":"/en/articles/legacy-code/","title":"Working effectively with legacy code","tags":["refactoring","tests"],"dg-note-properties":{"title":"Working effectively with legacy code","date":"2018-01-29","categories":["programming"],"tags":["refactoring","tests"],"description":"Notes on Michael Feathers' book: how to change existing software safely and which techniques to use to break dependencies.","lang":"en","translation":"/articulos/legacy-code/"}}
+{"dg-publish":true,"dg-path":"Articulos/2018-01-29-working-effectively-with-legacy-code/Working effectively with legacy code (EN).md","dg-permalink":"articles/legacy-code","permalink":"/articles/legacy-code/","title":"Working effectively with legacy code","tags":["refactoring","tests"],"dg-note-properties":{"title":"Working effectively with legacy code","date":"2018-01-29","categories":["programming"],"tags":["refactoring","tests"],"description":"Notes on Michael Feathers' book: how to change existing software safely and which techniques to use to break dependencies.","lang":"en","translation":"/articulos/legacy-code/"}}
 ---
 
 

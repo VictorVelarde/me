@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Posts.md","permalink":"/posts/","dg-note-properties":{"lang":"es","translation":"/en/posts/"}}
+{"dg-publish":true,"dg-path":"Posts.md","dg-permalink":"articulos","permalink":"/articulos/","title":"Artículos","dg-note-properties":{"title":"Artículos","lang":"es","translation":"/articles/"}}
 ---
 
 - [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/Una consola retro como panel de mi cerebro digital con IA\|Una consola retro como panel de mi cerebro digital con IA]]: 2026-12-04

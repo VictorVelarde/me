@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 03 - Running a prompt.md","dg-permalink":"en/articles/promptly-03-running","permalink":"/en/articles/promptly-03-running/","title":"Promptly 03 - Running a prompt","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 03 - Running a prompt","date":"2025-05-16","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 3: thinking about the product's users and building the action to run or copy a prompt.","lang":"en","translation":"/articulos/promptly-03-ejecutar/"}}
+{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 03 - Running a prompt.md","dg-permalink":"articles/promptly-03-running","permalink":"/articles/promptly-03-running/","title":"Promptly 03 - Running a prompt","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 03 - Running a prompt","date":"2025-05-16","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 3: thinking about the product's users and building the action to run or copy a prompt.","lang":"en","translation":"/articulos/promptly-03-ejecutar/"}}
 ---
 
 

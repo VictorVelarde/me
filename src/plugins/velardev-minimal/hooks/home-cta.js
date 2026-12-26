@@ -23,10 +23,10 @@ const ESTILOS = `<style>
 function anadirCta(html, en) {
   const correo = (html.match(/href="mailto:([^"]+)"/) || [])[1];
   const textos = en
-    ? { posts: "Read the posts", correo: "Get in touch" }
-    : { posts: "Leer los posts", correo: "Escríbeme" };
+    ? { posts: "Read the articles", correo: "Get in touch", url: "/articles/" }
+    : { posts: "Leer los artículos", correo: "Escríbeme", url: "/articulos/" };
   const botones =
-    `<p class="home-cta"><a class="home-cta-primary" href="/posts/">${textos.posts}</a>` +
+    `<p class="home-cta"><a class="home-cta-primary" href="${textos.url}">${textos.posts}</a>` +
     (correo ? `<a class="home-cta-secondary" href="mailto:${correo}">${textos.correo}</a>` : "") +
     `</p>`;
 

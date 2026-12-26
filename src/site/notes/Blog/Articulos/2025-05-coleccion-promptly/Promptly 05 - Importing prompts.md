@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 05 - Importing prompts.md","dg-permalink":"en/articles/promptly-05-importing","permalink":"/en/articles/promptly-05-importing/","title":"Promptly 05 - Importing prompts","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 05 - Importing prompts","date":"2025-05-18","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 5: importing prompts from other sources and setting up the project's own domain.","lang":"en","translation":"/articulos/promptly-05-importar/"}}
+{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 05 - Importing prompts.md","dg-permalink":"articles/promptly-05-importing","permalink":"/articles/promptly-05-importing/","title":"Promptly 05 - Importing prompts","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 05 - Importing prompts","date":"2025-05-18","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 5: importing prompts from other sources and setting up the project's own domain.","lang":"en","translation":"/articulos/promptly-05-importar/"}}
 ---
 
 

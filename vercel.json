@@ -36,6 +36,9 @@
         { "src": "/articulos/2026-04-13-programadores-en-simcity/con-la-ia-los-programadores-ya-vivimos-en-sim-city/?", "status": 308, "headers": { "Location": "/articulos/programadores-simcity/" } },
         { "src": "/articulos/2026-10-14-tu-trabajo-es-aprender/con-la-ia-tu-trabajo-es-aprender/?", "status": 308, "headers": { "Location": "/articulos/tu-trabajo-es-aprender/" } },
         { "src": "/articulos/2026-11-11-la-muerte-de-la-interfaz/la-muerte-de-la-interfaz-a-manos-de-la-ia/?", "status": 308, "headers": { "Location": "/articulos/la-muerte-de-la-interfaz/" } },
+        { "src": "/posts/?", "status": 308, "headers": { "Location": "/articulos/" } },
+        { "src": "/en/posts/?", "status": 308, "headers": { "Location": "/articles/" } },
+        { "src": "/en/articles/(.*)", "status": 308, "headers": { "Location": "/articles/$1" } },
         { "handle": "filesystem" },
         { "src": "/(.*)", "status": 404, "dest": "/404" }
       ]

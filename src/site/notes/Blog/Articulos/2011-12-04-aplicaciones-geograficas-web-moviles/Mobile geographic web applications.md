@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2011-12-04-aplicaciones-geograficas-web-moviles/Mobile geographic web applications.md","dg-permalink":"en/articles/mobile-web-gis","permalink":"/en/articles/mobile-web-gis/","title":"Mobile geographic web applications","tags":["geoinquietos","jquery","mobile","web"],"dg-note-properties":{"title":"Mobile geographic web applications","date":"2011-12-04","categories":["gis","javascript"],"tags":["geoinquietos","jquery","mobile","web"],"description":"Developing geographic web applications designed for mobiles and tablets: a presentation for Geoinquietos Cantabria and some tools.","lang":"en","translation":"/articulos/sig-web-moviles/"}}
+{"dg-publish":true,"dg-path":"Articulos/2011-12-04-aplicaciones-geograficas-web-moviles/Mobile geographic web applications.md","dg-permalink":"articles/mobile-web-gis","permalink":"/articles/mobile-web-gis/","title":"Mobile geographic web applications","tags":["geoinquietos","jquery","mobile","web"],"dg-note-properties":{"title":"Mobile geographic web applications","date":"2011-12-04","categories":["gis","javascript"],"tags":["geoinquietos","jquery","mobile","web"],"description":"Developing geographic web applications designed for mobiles and tablets: a presentation for Geoinquietos Cantabria and some tools.","lang":"en","translation":"/articulos/sig-web-moviles/"}}
 ---
 
 

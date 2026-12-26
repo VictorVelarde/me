@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2015-02-24-recursos-para-aprender-qgis/Resources to learn QGIS.md","dg-permalink":"en/articles/resources-learn-qgis","permalink":"/en/articles/resources-learn-qgis/","title":"Resources to learn QGIS","tags":["qgis"],"dg-note-properties":{"title":"Resources to learn QGIS","date":"2015-02-24","categories":["gis"],"tags":["qgis"],"coverImage":"logoqgis.png","description":"A collection of basic links and free tutorials for learning QGIS, the free desktop GIS that can be extended with plugins.","lang":"en","translation":"/articulos/recursos-aprender-qgis/"}}
+{"dg-publish":true,"dg-path":"Articulos/2015-02-24-recursos-para-aprender-qgis/Resources to learn QGIS.md","dg-permalink":"articles/resources-learn-qgis","permalink":"/articles/resources-learn-qgis/","title":"Resources to learn QGIS","tags":["qgis"],"dg-note-properties":{"title":"Resources to learn QGIS","date":"2015-02-24","categories":["gis"],"tags":["qgis"],"coverImage":"logoqgis.png","description":"A collection of basic links and free tutorials for learning QGIS, the free desktop GIS that can be extended with plugins.","lang":"en","translation":"/articulos/recursos-aprender-qgis/"}}
 ---
 
 

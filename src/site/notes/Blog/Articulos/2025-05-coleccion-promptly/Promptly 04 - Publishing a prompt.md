@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 04 - Publishing a prompt.md","dg-permalink":"en/articles/promptly-04-publishing","permalink":"/en/articles/promptly-04-publishing/","title":"Promptly 04 - Publishing a prompt","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 04 - Publishing a prompt","date":"2025-05-17","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 4: sharing and publishing a prompt so other people can see it.","lang":"en","translation":"/articulos/promptly-04-publicar/"}}
+{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 04 - Publishing a prompt.md","dg-permalink":"articles/promptly-04-publishing","permalink":"/articles/promptly-04-publishing/","title":"Promptly 04 - Publishing a prompt","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 04 - Publishing a prompt","date":"2025-05-17","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 4: sharing and publishing a prompt so other people can see it.","lang":"en","translation":"/articulos/promptly-04-publicar/"}}
 ---
 
 

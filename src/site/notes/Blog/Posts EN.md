@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Posts EN.md","dg-permalink":"en/posts","permalink":"/en/posts/","title":"Posts","dg-note-properties":{"title":"Posts","lang":"en","translation":"/posts/"}}
+{"dg-publish":true,"dg-path":"Posts EN.md","dg-permalink":"articles","permalink":"/articles/","title":"Articles","dg-note-properties":{"title":"Articles","lang":"en","translation":"/articulos/"}}
 ---
 
 - [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/A retro handheld as the dashboard for my AI-powered digital brain\|A retro handheld as the dashboard for my AI-powered digital brain]]: 2026-12-04

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 06 - Searching prompts.md","dg-permalink":"en/articles/promptly-06-searching","permalink":"/en/articles/promptly-06-searching/","title":"Promptly 06 - Searching prompts","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 06 - Searching prompts","date":"2025-05-19","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 6: an improved prompt list with usernames, and collections with tags so prompts can be searched.","lang":"en","translation":"/articulos/promptly-06-buscar/"}}
+{"dg-publish":true,"dg-path":"Articulos/2025-05-coleccion-promptly/Promptly 06 - Searching prompts.md","dg-permalink":"articles/promptly-06-searching","permalink":"/articles/promptly-06-searching/","title":"Promptly 06 - Searching prompts","tags":["nextjs","supabase","postgresql","ai"],"dg-note-properties":{"title":"Promptly 06 - Searching prompts","date":"2025-05-19","categories":["programming"],"tags":["nextjs","supabase","postgresql","ai"],"description":"Promptly session 6: an improved prompt list with usernames, and collections with tags so prompts can be searched.","lang":"en","translation":"/articulos/promptly-06-buscar/"}}
 ---
 
 

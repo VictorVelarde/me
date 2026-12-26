@@ -114,7 +114,7 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Inicio", "item": _base + "/" },
-    { "@type": "ListItem", "position": 2, "name": "Posts", "item": _base + "/posts/" },
+    { "@type": "ListItem", "position": 2, "name": ("Articles" if _en else "Artículos"), "item": _base + ("/articles/" if _en else "/articulos/") },
     { "@type": "ListItem", "position": 3, "name": (title or page.fileSlug), "item": _url }
   ]
 } -%}

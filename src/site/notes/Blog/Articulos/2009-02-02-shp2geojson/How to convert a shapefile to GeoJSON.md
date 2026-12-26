@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Articulos/2009-02-02-shp2geojson/How to convert a shapefile to GeoJSON.md","dg-permalink":"en/articles/shp-to-geojson","permalink":"/en/articles/shp-to-geojson/","title":"How to convert a shapefile to GeoJSON","tags":["geojson","ogr2ogr","openlayers","shapefile"],"dg-note-properties":{"title":"How to convert a shapefile to GeoJSON","date":"2009-02-02","categories":["gis","opensource"],"tags":["geojson","ogr2ogr","openlayers","shapefile"],"description":"How to quickly convert a shapefile to GeoJSON so you can publish it in an OpenLayers viewer, without setting up a server like Geoserver.","lang":"en","translation":"/articulos/shp2geojson/"}}
+{"dg-publish":true,"dg-path":"Articulos/2009-02-02-shp2geojson/How to convert a shapefile to GeoJSON.md","dg-permalink":"articles/shp-to-geojson","permalink":"/articles/shp-to-geojson/","title":"How to convert a shapefile to GeoJSON","tags":["geojson","ogr2ogr","openlayers","shapefile"],"dg-note-properties":{"title":"How to convert a shapefile to GeoJSON","date":"2009-02-02","categories":["gis","opensource"],"tags":["geojson","ogr2ogr","openlayers","shapefile"],"description":"How to quickly convert a shapefile to GeoJSON so you can publish it in an OpenLayers viewer, without setting up a server like Geoserver.","lang":"en","translation":"/articulos/shp2geojson/"}}
 ---
 
 

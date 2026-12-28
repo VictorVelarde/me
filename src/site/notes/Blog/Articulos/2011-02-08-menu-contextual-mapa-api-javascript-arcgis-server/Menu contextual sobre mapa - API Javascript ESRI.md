@@ -10,7 +10,7 @@ El resultado final sería algo como esto:
 
 Para el menu vamos a usar la librería de Javascript dojo y el mapa estará realizado con el [API ESRI de Javascript](http://help.arcgis.com/EN/webapi/javascript/arcgis/index.html).
 
-Tomaremos como base un [ejemplo de ESRI para mostrar un mapa topográfico]((http://resources.esri.com/help/9.3/arcgisserver/apis/javascript/arcgis/demos/map/map_topo.html)). Y ahora a ese codigo vamos a añadirle la funcionalidad del menu emergente.
+Tomaremos como base un [ejemplo de ESRI para mostrar un mapa topográfico](http://resources.esri.com/help/9.3/arcgisserver/apis/javascript/arcgis/demos/map/map_topo.html). Y ahora a ese codigo vamos a añadirle la funcionalidad del menu emergente.
 
 Para ello: 
 

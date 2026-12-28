@@ -4,16 +4,18 @@ eleventyExcludeFromCollections: true
 ---
 {%- set _base = meta.siteBaseUrl.replace(r/\/+$/, "") -%}
 {%- set _posts = [] -%}
+{%- set _postsEn = [] -%}
 {%- for p in collections.all -%}
-{%- if p.url.startsWith("/articulos/") and not p.data.hide and p.data.noteProps and p.data.noteProps.date -%}
-{%- set _posts = (_posts.push(p), _posts) -%}
+{%- if not p.data.hide and p.data.noteProps and p.data.noteProps.date -%}
+{%- if p.url.startsWith("/articulos/") -%}{%- set _posts = (_posts.push(p), _posts) -%}{%- endif -%}
+{%- if p.url.startsWith("/articles/") -%}{%- set _postsEn = (_postsEn.push(p), _postsEn) -%}{%- endif -%}
 {%- endif -%}
 {%- endfor -%}
 # Víctor Velarde
 
 > Product Engineer construyendo productos con IA. Senior Software Engineer en MOGU, en remoto desde Santander (España). Este sitio es mi blog personal: IA aplicada a producto, agentes, sistemas de información geográfica (SIG) y desarrollo full-stack.
 
-Contenido en español; la presentación, «Acerca de» y la carrera tienen versión en inglés.
+Contenido en español, con versión en inglés de los artículos, la presentación, «Acerca de» y la carrera.
 
 ## Sobre mí
 
@@ -26,9 +28,14 @@ Contenido en español; la presentación, «Acerca de» y la carrera tienen versi
 {% for p in _posts | sort(true, false, "data.noteProps.date") -%}
 - [{{ p.data.title }}]({{ _base }}{{ p.url }}): {{ p.data.noteProps.date }}
 {% endfor %}
+## Articles (English)
+
+{% for p in _postsEn | sort(true, false, "data.noteProps.date") -%}
+- [{{ p.data.title }}]({{ _base }}{{ p.url }}): {{ p.data.noteProps.date }}
+{% endfor %}
 ## Optional
 
-- [Índice de posts]({{ _base }}/posts/)
+- [Índice de artículos]({{ _base }}/articulos/) · [Articles index]({{ _base }}/articles/)
 - [Home]({{ _base }}/home/), [About]({{ _base }}/about/), [Career]({{ _base }}/career/): versión en inglés
 - [Feed Atom]({{ _base }}/feed.xml)
 - [Sitemap]({{ _base }}/sitemap.xml)

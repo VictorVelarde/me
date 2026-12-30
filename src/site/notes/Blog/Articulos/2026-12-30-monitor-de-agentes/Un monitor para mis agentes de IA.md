@@ -61,7 +61,7 @@ A lo que sí le dediqué algo más de rato fue a pulir algunos detalles para mej
 
 ![te-necesita-es.png](/img/user/Blog/Articulos/2026-12-30-monitor-de-agentes/media/te-necesita-es.png)
 
-![pets.gif](/img/user/Blog/Articulos/2026-12-30-monitor-de-agentes/media/pets.gif)
+![pets.gif\|350](/img/user/Blog/Articulos/2026-12-30-monitor-de-agentes/media/pets.gif)
 
 - **No saturación de alertas:** tener algo al lado del monitor principal siempre parpadeando no tiene sentido, produce fatiga de alarmas. Cuando se produce la petición de atención existe una breve ráfaga visual + un sonido de notificación suave. Después, la UI pasa a un «latido tranquilo» y un recordatorio más breve cada 3 minutos, para que no se me pase.
 

@@ -61,7 +61,7 @@ Where I did spend a bit more time was polishing a few details to improve the exp
 
 ![te-necesita-en.png](/img/user/Blog/Articulos/2026-12-30-monitor-de-agentes/media/te-necesita-en.png)
 
-![pets.gif](/img/user/Blog/Articulos/2026-12-30-monitor-de-agentes/media/pets.gif)
+![pets.gif\|350](/img/user/Blog/Articulos/2026-12-30-monitor-de-agentes/media/pets.gif)
 
 - **No alert overload:** having something next to the main monitor blinking all the time makes no sense; it causes alarm fatigue. When attention is requested there's a short visual burst + a soft notification sound. After that, the UI switches to a "calm heartbeat" and a shorter reminder every 3 minutes, so I don't miss it.
 

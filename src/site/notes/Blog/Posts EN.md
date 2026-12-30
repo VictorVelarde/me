@@ -2,6 +2,7 @@
 {"dg-publish":true,"dg-path":"Posts EN.md","dg-permalink":"articles","permalink":"/articles/","title":"Articles","dg-note-properties":{"title":"Articles","lang":"en","translation":"/articulos/"}}
 ---
 
+- [[Blog/Articulos/2026-12-30-monitor-de-agentes/A monitor for my AI agents\|A monitor for my AI agents]]: 2026-12-30
 - [[Blog/Articulos/2026-12-04-una-consola-retro-como-panel-de-mi-cerebro-digital/A retro handheld as the dashboard for my AI-powered digital brain\|A retro handheld as the dashboard for my AI-powered digital brain]]: 2026-12-04
 - [[Blog/Articulos/2026-11-11-la-muerte-de-la-interfaz/The death of the interface at the hands of AI\|The death of the interface at the hands of AI]]: 2026-11-11
 - [[Blog/Articulos/2026-10-14-tu-trabajo-es-aprender/With AI, your job is learning\|With AI, your job is learning]]: 2026-10-14
